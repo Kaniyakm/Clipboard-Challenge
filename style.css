@@ -1,0 +1,79 @@
+/* -------------------------------
+   Clipboard Landing Page Styles
+--------------------------------*/
+
+/* 1️⃣ Base setup */
+body {
+  font-family: "Bai Jamjuree", sans-serif;
+  color: hsl(210, 10%, 33%);
+  background-color: white;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+/* 2️⃣ Typography */
+h1, h2, h3, h4, h5 {
+  font-weight: 600;
+  color: hsl(210, 10%, 33%);
+}
+
+p {
+  color: hsl(201, 11%, 66%);
+}
+
+/* 3️⃣ Buttons */
+.btn-primary {
+  background-color: hsl(171, 66%, 44%);
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: hsl(171, 66%, 35%);
+}
+
+.btn-success {
+  background-color: hsl(233, 100%, 69%);
+  border: none;
+}
+
+.btn-success:hover {
+  background-color: hsl(233, 100%, 60%);
+}
+
+/* 4️⃣ Layout spacing */
+section {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+footer {
+  padding: 40px 0;
+}
+
+/* 5️⃣ Footer links */
+footer a {
+  color: hsl(210, 10%, 33%);
+  transition: 0.3s;
+}
+
+footer a:hover {
+  color: hsl(171, 66%, 44%);
+}
+
+/* 6️⃣ Responsive tweaks */
+@media (max-width: 768px) {
+  section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  .row.align-items-center {
+    text-align: center;
+  }
+
+  .row.align-items-center img {
+    margin-bottom: 30px;
+  }
+}
+
